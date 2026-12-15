@@ -1,0 +1,50 @@
+.div_2 {
+  text-align: center;
+  border-radius: 10px;
+  color:aliceblue;
+  border: 1px solid rgb(129, 129, 129);
+}
+#contenedor {
+
+    background: linear-gradient(to bottom, rgb(209, 209, 209), rgb(151, 151, 151));
+    display: grid;
+    padding: 2%;
+    width: 70%;
+    height: 70%;
+    grid-template-columns: 20% 60% 20%;
+    grid-template-rows: 20% 60% 20%;
+    grid-template-areas: 
+        "cabecera cabecera cabecera"
+        "menu contenido lateral"
+        "pie pie pie";
+}
+#lateral {
+    background-color: rgb(240, 118, 61);
+    grid-area: lateral;
+    margin-top: 3%;
+    margin-bottom: 3%;
+  
+}
+#contenido {
+    background-color: rgb(45, 187, 192);
+    grid-area: contenido;
+    margin-top: 1%;
+    margin-bottom: 1%;
+
+
+}
+#cabecera {
+    background-color: rgb(12, 58, 110);
+    grid-area: cabecera;
+
+}
+#pie {
+    background-color: rgb(71, 0, 138);
+    grid-area: pie;
+}
+#menu {
+    background-color: rgb(140, 202, 70);
+    grid-area: menu;
+    margin-top: 3%;
+    margin-bottom: 3%;
+}

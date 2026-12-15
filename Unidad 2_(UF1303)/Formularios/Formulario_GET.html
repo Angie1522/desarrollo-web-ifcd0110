@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulario</title>
+    </head>
+    <body>
+        <form method="GET"> 
+            <!--usamos GET porque la información que nos dan no es privada y además 
+            modificará los resultados mostrados al enviar el formulario-->
+            <h1>Encuentra tu actividad ideal:</h1>
+            <label for="ciudad">Ciudad</label>
+            <input type="text" name="ciudad" value="">
+            <br>
+            <br>
+            <label for="gustos">Prefieres...</label><br>
+            <select name="actividad">
+                <optgroup label="Ocio">
+                    <option value="Teatro">Teatro</option>
+                    <option value="Cine">Cine</option>
+                </optgroup>
+                <optgroup label="Deporte">
+                    <option value="Futbol">Fútbol</option>
+                    <option value="Baloncesto">Baloncesto</option>
+                </optgroup>
+                <optgroup label="Musica">
+                    <option value="Opera">Ópera</option>
+                    <option value="Concierto">Concierto</option>
+                </optgroup>
+            </select>
+            <br>
+            <br>
+            <label for="fecha">Fecha</label>
+            <input type="date" name="dia" value=""><br>
+            <br>
+            <input type="submit" value="Haz match!"> 
+        </form>
+    </body>
+</html>
