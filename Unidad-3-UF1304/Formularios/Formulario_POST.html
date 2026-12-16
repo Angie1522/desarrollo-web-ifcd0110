@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulario_priv</title>
+    </head>
+    <body>
+        <form method="POST">
+            <!--usamos POST porque la información que nos dan es privada y queremos
+            proteger los datos del usuario, además pueden cargar una imagen de perfil y 
+            con POST tenemos más cantidad de bytes-->
+            <h1>Registrate</h1>
+            <label for="nombre">Nombre</label><br>
+            <input type="text" name="nombre" value="">
+            <br>
+            <br>
+            <label for="apellidos">Apellidos</label><br>
+            <input type="text" name="apellidos" value="">
+            <br>
+            <br>
+            <label for="correo">E-mail</label><br>
+            <input type="email" name="correo" value="">
+            <br>
+            <br>
+            <label for="tlf">Teléfono</label><br>
+            <input type="number" name="tlf" value="">
+            <br>
+            <br>
+            <label for="imagenPerfil">Imágen de perfil</label><br>
+            <input type="file" name="imagen" value="">
+            <br>
+            <br>
+            <label for="nickname">Usuario</label><br>
+            <input type="text" name="nickname" value="">
+            <br>
+            <br>
+            <label for="contrasena">Password</label><br>
+            <input type="password" name="contrasena" value="">
+            <br>
+            <br>
+            <label for="newsletter">¿Quieres estar actualizad@?</label>
+            <p>Recibir nesletter</p>
+            Sí<input type="radio" value="si">
+            No<input type="radio" value="no">
+
+            
+
+            <br>
+            <br>
+            <input type="submit" value="Únete!">
+            <input type="reset" value="Empezar de nuevo">
+
+
+
+        </form>
+    </body>
+</html>
